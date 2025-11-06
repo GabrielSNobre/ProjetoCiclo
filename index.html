@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciclo Sem Mistério</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modal.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Ciclo Sem Mistério</div>
+            <div class="tagline">Informações sobre primeira menstruação</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Os módulos serão carregados dinamicamente via JavaScript -->
+        <div id="modules-container"></div>
+    </div>
+
+    <!-- Modal Structure -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <div class="nav-item active" data-module="module1">
+            <div class="nav-icon">🩸</div>
+            <div class="nav-label">Ciclo</div>
+        </div>
+        <div class="nav-item" data-module="module2">
+            <div class="nav-icon">💪</div>
+            <div class="nav-label">Bem-estar</div>
+        </div>
+        <div class="nav-item" data-module="module3">
+            <div class="nav-icon">🧺</div>
+            <div class="nav-label">Cuidados</div>
+        </div>
+        <div class="nav-item" data-module="module4">
+            <div class="nav-icon">💘</div>
+            <div class="nav-label">Prevenção</div>
+        </div>
+        <div class="nav-item" data-module="module5">
+            <div class="nav-icon">✅</div>
+            <div class="nav-label">Ajuda</div>
+        </div>
+    </nav>
+
+    <footer>
+        <div class="container">
+            <p>Ciclo Sem Mistério - Informações sobre primeira menstruação</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/modal.js"></script>
+</body>
+</html>

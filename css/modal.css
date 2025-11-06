@@ -1,0 +1,115 @@
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-content {
+    background-color: var(--branco);
+    margin: 5% auto;
+    padding: 25px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    animation: slideIn 0.3s;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: var(--cinza-escuro);
+    transition: color 0.3s;
+}
+
+.close-modal:hover {
+    color: var(--vermelho-pastel);
+}
+
+.modal-title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: var(--cinza-escuro);
+    border-left: 4px solid var(--salmão-pastel);
+    padding-left: 10px;
+}
+
+.modal-body {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.modal-tip-list {
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+.modal-tip-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    padding: 12px;
+    background-color: var(--cinza-claro);
+    border-radius: 10px;
+}
+
+.modal-tip-icon {
+    margin-right: 10px;
+    font-size: 1.5rem;
+}
+
+.modal-phase-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.modal-phase-card {
+    background-color: var(--cinza-claro);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.modal-phase-title {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--cinza-escuro);
+}
+
+.modal-alert-list {
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+.modal-alert-item {
+    background-color: var(--rosa-claro);
+    border-left: 4px solid var(--vermelho-pastel);
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 0 8px 8px 0;
+}
